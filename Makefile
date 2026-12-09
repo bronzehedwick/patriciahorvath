@@ -9,11 +9,6 @@ build: ## Runs `zola`.
 clean: ## Remove build directory.
 	@if [ -d docs ]; then rm -rf docs; fi && mkdir docs
 
-sync: ## Push built site to the server.
-	@rsync --recursive --delete --rsh=ssh --exclude=".*" --quiet docs/ waitstaff_deploy:/usr/local/www/patricialhorvath.com
-
-web: clean build sync ## Build and sync to the server.
-
 serve: ## Start development server in the background.
 	@zola serve > zola.log 2>&1 &
 
