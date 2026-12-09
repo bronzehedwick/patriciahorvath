@@ -39,10 +39,10 @@ build_search_index = false
     name = "Stories and Essays"
     weight = -80
     url = "/publications/"
-  [[extra.menu]]
-    name = "Events"
-    weight = -70
-    url = "/events/"
+  # [[extra.menu]]
+  #   name = "Events"
+  #   weight = -70
+  #   url = "/events/"
   [[extra.menu]]
     name = "Contact"
     weight = -60
